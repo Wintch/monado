@@ -1,3 +1,21 @@
+> **This is not the official Monado repository.**
+> It is a personal copy of [Monado](https://gitlab.freedesktop.org/monado/monado) with experimental changes
+> for the HP Reverb G2 headset and its controllers on Linux, branched from upstream commit `735e29e4`
+> (August 2026). The Monado project does not maintain or endorse these changes; please do not report
+> problems with them upstream.
+>
+> - `main`: resilience of the WMR driver, controller support, tracking and frame pacing. Includes one
+>   commit by Ashish Kumar Singh.
+> - `lab-full`: `main` plus later experiments (headset presence and standby, camera and tracking
+>   diagnostics). Less tested.
+>
+> Tested on a single rig. Many of the new behaviours are controlled by `WMR_*` and `SLAM_*` environment
+> variables; each commit message gives the details. A curated patch series on the same base, with notes
+> and measurements, lives in [reverb-g2](https://github.com/Wintch/reverb-g2). It may differ from these
+> branches.
+>
+> The original Monado README follows.
+
 # Monado - XR Runtime (XRT)
 
 <!--
